@@ -12,7 +12,7 @@ Note: the example images were generated with ComfyUI.
 
 See documentation below.
 
-[Download ImgaViewer](Release/ImgaViewer.zip)
+[Download ImgaViewer](https://github.com/mbruines/ImgaViewer/releases/latest)
 
 ## Some screen 2 examples.
 <img src="Screenshots/screen2.png" width="400">
