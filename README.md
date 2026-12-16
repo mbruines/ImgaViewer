@@ -1,6 +1,6 @@
 # ImgaViewer – MSX, Amiga & C64 Image Viewer and Converter
 
-started out as an image viewer for sorting my photographs, with big thumbnails to see details like closed eyes. However, it ended up displaying all registered WMI videos, as well as a lot of MSX formats in every screen mode (including V9000), a C64 viewer, and an Amiga viewer. The name? Well, that was a typo, but I kept it anyway.
+ImgaViewer started out as an image viewer for sorting my photographs, with big thumbnails to see details like closed eyes. However, it ended up displaying all registered WMI videos, as well as a lot of MSX formats in every screen mode (including V9000), a C64 viewer, and an Amiga viewer. The name? Well, that was a typo, but I kept it anyway.
 
 In the meantime, a converter for MSX (1/2/2+ and V9000), C64, and Amiga has been added, where you can define your own routing. Sometimes it is not possible to create a good replica due to color limitations, especially on MSX screen 2 and the C64. Because of this, I took a different approach. Since I usually ended up editing images and pictures in Clip Studio Paint first using filters, I replicated my most used filters to apply before conversion. For example, "multiply" can help a lot with light pastel colors, but some "color dodge" might also be needed. 
 
