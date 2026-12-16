@@ -22,7 +22,7 @@ See documentation below.
 <img src="Screenshots/C64.png" width="400">
 
 ## Some MSX-2 examples (screen 4/5/7)
-<img src="Screenshots/screen 5.png" width="400">
+<img src="Screenshots/Screen 5.png" width="400">
 <img src="Screenshots/Screen 7.png" width="400">
 
 ## Screen 4
@@ -40,7 +40,7 @@ See documentation below.
 <img src="Screenshots/OCS.png" width="400">
 <img src="Screenshots/EHB.png" width="400">
 
-## Amiga AGA (8bit indexed en HAM8)
+## Amiga AGA (8bit indexed and HAM8)
 <img src="Screenshots/AGA 8Bit.png" width="400">
 <img src="Screenshots/AGA HAM8.png" width="400">
 
