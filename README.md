@@ -1,6 +1,6 @@
 ---
-title: ImgaViewer – MSX, Amiga & C64 Image Viewer and Converter
-description: Free Windows image viewer and retro graphics converter for MSX (Screen 1/2/5/7/12, V9990), Amiga (OCS, ECS, AGA, HAM8), and C64.
+title: "ImgaViewer - MSX, Amiga & C64 Image Viewer and Converter"
+description: "Free Windows image viewer and retro graphics converter for MSX (Screen 1/2/5/7/12, V9990), Amiga (OCS, ECS, AGA, HAM8), and C64."
 ---
 # ImgaViewer – MSX, Amiga & C64 Image Viewer and Converter
 
